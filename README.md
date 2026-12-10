@@ -96,5 +96,3 @@ Install any required external libraries before execution.
 
 B.Tech – Electronics and Computer Engineering  
 SRM Institute of Science and Technology
-
-**Purpose:** Technical Assignment Submission – AccuKnox AI Security Engineer.
